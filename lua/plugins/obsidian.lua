@@ -44,6 +44,8 @@ return {
 					time_format = "%H:%M",
 				},
 			})
+
+			vim.keymap.set("n", "<leader>o", ":Obsidian<cr>")
 		end,
 	},
 
