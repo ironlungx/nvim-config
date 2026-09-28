@@ -46,6 +46,7 @@ return {
 			})
 
 			vim.keymap.set("n", "<leader>o", ":Obsidian<cr>")
+			vim.keymap.set("n", "<M-l>", "<cmd>Obsidian toggle_checkbox<cr>")
 		end,
 	},
 
