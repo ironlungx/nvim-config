@@ -29,17 +29,20 @@ local servers = {
 		},
 	},
 
-	pylsp = {
+	ty = {
 		settings = {
-			pylsp = {
-				plugins = {
-					black = { enabled = true }, -- Formatter
-					pylint = { enabled = true }, -- Linter
-					pyflakes = { enabled = false },
-					yapf = { enabled = false },
-					autopep8 = { enabled = false },
-					ruff = { enabled = true },
-				},
+			ty = {
+				-- ty language server settings go here
+			},
+		},
+	},
+	ruff = {
+		cmd = { "ruff", "server" },
+		filetypes = { "python" },
+		root_markers = { "*.py" },
+		init_options = {
+			settings = {
+				-- Ruff language server settings go here
 			},
 		},
 	},
