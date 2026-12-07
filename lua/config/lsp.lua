@@ -47,6 +47,27 @@ local servers = {
 		},
 	},
 
+	rust_analyzer = {
+		settings = {
+			["rust-analyzer"] = {
+				imports = {
+					granularity = {
+						group = "module",
+					},
+					prefix = "self",
+				},
+				cargo = {
+					buildScripts = {
+						enable = true,
+					},
+				},
+				procMacro = {
+					enable = true,
+				},
+			},
+		},
+	},
+
 	stylua = {}, -- Used to format Lua code
 
 	-- Special Lua Config, as recommended by neovim help docs
