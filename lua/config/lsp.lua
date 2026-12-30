@@ -13,18 +13,30 @@ local servers = {
 		settings = {},
 	},
 
-	nixd = {
-		nixd = {
-			nixpkgs = {
-				expr = "import <nixpkgs> { }",
-			},
-			options = {
-				nixos = {
-					expr = '(builtins.getFlake "/home/ironlung/nix-config/").nixosConfigurations.valinor.options',
-				},
-				home_manager = {
-					expr = '(builtins.getFlake "/home/ironlung/nix-config").homeConfigurations."ironlung@valinor".options',
-				},
+	-- nixd = {
+	-- 	nixd = {
+	-- 		nixpkgs = {
+	-- 			expr = "import <nixpkgs> { }",
+	-- 		},
+	-- 		options = {
+	-- 			nixos = {
+	-- 				expr = '(builtins.getFlake "/home/ironlung/nix-config/").nixosConfigurations.valinor.options',
+	-- 			},
+	-- 			home_manager = {
+	-- 				expr = '(builtins.getFlake "/home/ironlung/nix-config").homeConfigurations."ironlung@valinor".options',
+	-- 			},
+	-- 		},
+	-- 	},
+	-- },
+
+	nib = {
+		cmd = { "nib", "lsp" },
+		filetypes = { "nix" },
+		root_markers = { ".nib.toml", ".nib", "flake.nix", ".git" },
+		-- Optional, see the editor settings in configuration.md.
+		settings = {
+			nib = {
+				configuration = { lint = { ignore = { "unused-with" } } },
 			},
 		},
 	},
